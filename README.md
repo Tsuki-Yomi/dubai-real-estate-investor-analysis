@@ -20,7 +20,7 @@ An end-to-end analysis of Dubai property sales (2015-2026) built for a retail in
 4. **Delivery Risk and Supply:** overdue projects, planned completions, supply pressure per area
 5. **Method and Limitations:** rules, definitions and caveats
 
-Screenshots are in [`dashboard/screenshots/`](dashboard/screenshots/) and a PDF export is in [`dashboard/`](dashboard/).
+Screenshots are in [`dashboard/Screenshots/`](dashboard/Screenshots/) and a PDF export is in [`dashboard/`](dashboard/).
 
 ## How it was built
 
