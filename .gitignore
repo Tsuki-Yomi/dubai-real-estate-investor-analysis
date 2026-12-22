@@ -1,0 +1,5 @@
+raw/
+*.csv
+*.pbix
+*.bak
+.DS_Store
