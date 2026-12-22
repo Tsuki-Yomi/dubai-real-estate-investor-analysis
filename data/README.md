@@ -9,7 +9,7 @@ No data is stored in this repository. Download the datasets from the Data.Dubai 
 | Lookup Real Estate Transactions Procedures | [Dataset page](https://data.dubai/en/l/465618) | SOURCE_FIELD |
 | Lookup Real Estate Transactions Groups | [Dataset page](https://data.dubai/en/l/465610) | SOURCE_FIELD |
 
-Licence: Open Data Licence ([licence text](LICENCE_LINK)). The dataset pages list the licence field as "Not specified" and no copyright notice (the Rights field is blank); the Open Data Licence offered on the same pages was applied.
+Licence: Open Data Licence ([licence text](https://data.dubai/documents/20117/0/Open+Data+License+-+English+%284%29.pdf/b4116590-0abb-ee75-5d74-ca33eca79b64?version=1.0&t=1762239598209&download=true)). The dataset pages list the licence field as "Not specified" and no copyright notice (the Rights field is blank); the Open Data Licence offered on the same pages was applied.
 
 Accessed: 9 November 2026.
 
