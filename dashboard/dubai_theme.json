@@ -1,0 +1,15 @@
+{
+  "name": "Dubai Real Estate",
+  "dataColors": ["#1F3A5F", "#C8A24A", "#4F8FA8", "#8C9BAA", "#B5651D", "#2E7D6B", "#7A5C99", "#D9D2C3"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2A3A",
+  "tableAccent": "#C8A24A",
+  "good": "#2E7D6B",
+  "neutral": "#C8A24A",
+  "bad": "#B5473A",
+  "textClasses": {
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1B2A3A" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1F3A5F" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#5B6B7B" }
+  }
+}
