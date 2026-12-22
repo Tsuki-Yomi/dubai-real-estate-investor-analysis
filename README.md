@@ -2,7 +2,7 @@
 
 An end-to-end analysis of Dubai property sales (2015-2026) built for a retail investor deciding **where** and **when** to buy. Raw government open data went through PostgreSQL (staging, cleaning, analytics) into a five-page Power BI dashboard.
 
-![Market overview](dashboard/screenshots/p1_market_overview.png)
+![Market overview](dashboard/Screenshots/p1_market_overview.png)
 
 ## What the analysis found
 
