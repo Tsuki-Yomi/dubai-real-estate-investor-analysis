@@ -1,7 +1,5 @@
 # Project #2: Real Estate in Dubai: Data Cleaning Decisions Log
 
-How to use this file: every time profiling finds something, add a row (issue, evidence, rule). Status is Decided, Tentative (rule proposed, needs validation) or Open (not resolved yet). Keep it with the project documentation and update it as the project moves.
-
 ---
 
 ## 1. Source and provenance
