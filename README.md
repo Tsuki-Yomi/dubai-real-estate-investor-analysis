@@ -71,4 +71,4 @@ Source: Dubai Land Department open data from the Data.Dubai portal ([data.dubai]
 
 ## Author
 
-Mamoon Louay | [LinkedIn](https://www.linkedin.com/in/mamoon-al-tawashi/)
+Mamoon Al Tawashi | [LinkedIn](https://www.linkedin.com/in/mamoon-al-tawashi/)
