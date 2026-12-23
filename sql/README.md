@@ -6,6 +6,10 @@ PostgreSQL scripts, run in numeric order. Naming:
 - A `v` suffix (for example `09v`) is a validation script that only reads data and checks the step before it.
 - A letter suffix (for example `11b`, `17c`) is a follow-up or side step added after the main step with that number.
 
+Before running 17c_create_reader_role.sql, replace the password placeholder with your own.
+
+Comments that state expected values (for example row counts in the validation scripts) describe the database at that step. Later steps change some figures; for example, the bulk-registration rule is rebuilt in 17d.
+
 | Script | Purpose |
 |---|---|
 | `01_create_staging_queries` | Create the staging tables and load the raw files as text |
